@@ -89,3 +89,8 @@ body{
     display: none;
 }
 
+a{
+  text-decoration: none;
+  color: #ebfffc;
+  font-size: 10px;
+}
